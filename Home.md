@@ -71,151 +71,151 @@ FabCompontExt|19.80456576 | 12.51333333 | 18.77
 表名 | 字段名 | 转换类型 | ORACLE_TYPE | 主键 | 是否可为空 | 是否外键 | 长存环境是否有数据 | 样例 | 备注
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 FabRcdLithoParaInfo | sysId | String | VARCHAR2(45) | √ | × |  - |  - | uuid |  
-ovlData | String | VARCHAR2(18) | × | √ |  - |  - |  - |  
-retideId | String | VARCHAR2(40) | × | √ | -  | -  |  - |  
-focus | String | VARCHAR2(40) | × | √ |  - | -  | -  |  
-focusStep | String | VARCHAR2(40) | × | √ | -  |-   |  - |  
-energy | String | VARCHAR2(40) | × | √ |  - |  - | -  |  
-energyStep | String | VARCHAR2(40) | × | √ |  - |-   | -  |  
+-|ovlData | String | VARCHAR2(18) | × | √ |  - |  - |  - |  
+-|retideId | String | VARCHAR2(40) | × | √ | -  | -  |  - |  
+-|focus | String | VARCHAR2(40) | × | √ |  - | -  | -  |  
+-|focusStep | String | VARCHAR2(40) | × | √ | -  |-   |  - |  
+-|energy | String | VARCHAR2(40) | × | √ |  - |  - | -  |  
+-|energyStep | String | VARCHAR2(40) | × | √ |  - |-   | -  |  
 FabRcdStepInfo_NIM | sequence | Integer | Number(132) | √ | × |  - | -  | -  |  
-fromId | String | VARCHAR2(45) | √ | × |   -|  - | -  |  
-linkName | String | VARCHAR2(45) | √ | × |  - |  - | -  |  
-keyData | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
-toId | String | VARCHAR2(45) | × | √ |-   |   -| -  |  
-keyType | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
+-|fromId | String | VARCHAR2(45) | √ | × |   -|  - | -  |  
+-|linkName | String | VARCHAR2(45) | √ | × |  - |  - | -  |  
+-|keyData | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
+-|toId | String | VARCHAR2(45) | × | √ |-   |   -| -  |  
+-|keyType | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
 FabComponentEXT | sysId | String | VARCHAR2(45) | √ | × |   |   | uuid |  
-nextStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
-prevStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
-prevStepPerReticleId | String | VARCHAR2(255) | × | √ |   | × | null |  
-recipeName | String | VARCHAR2(255) | × | √ |   | × | null |  
-reticleFamily | String | VARCHAR2(255) | × | √ |   | × | null |  
-reticleId | String | VARCHAR2(255) | × | √ |   | × | null |  
-sourceLotId | String | VARCHAR2(255) | × | √ |   | × | null |  
-stepDescription | String | VARCHAR2(255) | × | √ |   | × | null |  
-waferPpid | String | VARCHAR2(255) | × | √ |   | × | null |  
-pmUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
-accumulatedReworkCount | Integer | Number(132) | × | √ |   |   | 0 |  
-alterStepCount | Integer | Number(132) | × | √ |   |   | 0 |  
-cleaningCount | Integer | Number(132) | × | √ |   |   | 0 |  
-fabFutureActions | Integer | Number(132) | × | √ |   |   | 0 |  
-thickness | Integer | Number(132) | × | √ |   |   | 0 |  
-totalReworkCount | Integer | Number(132) | × | √ |   |   | 0 |  
-totalUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
-usedCount | Integer | Number(132) | × | √ |   |   | 0 |  
-groupThickness | Integer | Number(132) | × | √ |   |   | 0 |  
-groupUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
-probingCount | Integer | Number(132) | × | √ |   |   | 0 |  
-dummyReUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
-lateStreworkPlanId | String | VARCHAR2(51) | × | √ |   | × | null |  
-prevParentRef | String | VARCHAR2(45) | × | √ |   | × | null |  
-prevStepHiStref | String | VARCHAR2(45) | × | √ |   | × | null |  
-aliasName | String | VARCHAR2(40) | × | √ |   | × | null |  
-currentPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
-destEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
-destEqpPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
-destStockerId | String | VARCHAR2(40) | × | √ |   | × | null |  
-destStockerPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
-destSubarea | String | VARCHAR2(40) | × | √ |   | × | null |  
-displayState | String | VARCHAR2(40) | × | √ |   | × | null |  
-dummyChamberId | String | VARCHAR2(40) | × | √ |   | × | null |  
-edcPlanName | String | VARCHAR2(40) | × | √ |   | × | null |  
-edcPlanRevision | String | VARCHAR2(40) | × | √ |   | × | null |  
-parent | String | VARCHAR2(45) | × | √ |   | × | null |  
-lastScrapHistory | String | VARCHAR2(46) | × | √ |   | × | null |  
-inQTimeFlag | String | CHAR(1) | × | √ |   | × | null |  
-extraStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
-futureActionGroup | String | VARCHAR2(40) | × | √ |   | × | null |  
-lastEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
-monitorCycleStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
-monitorStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
-nextResponseType | String | VARCHAR2(40) | × | √ |   | × | null |  
-nextStepPath | String | VARCHAR2(40) | × | √ |   | × | null |  
-orignalsLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
-prevStepPerEqp | String | VARCHAR2(40) | × | √ |   | × | null |  
-prevPhysicalLocation | String | VARCHAR2(40) | × | √ |   | × | null |  
-processSpeedByQTime | String | VARCHAR2(40) | × | √ |   | × | null |  
-requiredCapability | String | VARCHAR2(40) | × | √ |   | × | null |  
-reservedEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
-reserverdPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
-resourceType | String | VARCHAR2(40) | × | √ |   | × | null |  
-responsibleOwner | String | VARCHAR2(40) | × | √ |   | × | null |  
-reticleSet | String | VARCHAR2(40) | × | √ |   | × | null |  
-sourceComponentId | String | VARCHAR2(40) | × | √ |   | × | null |  
-subarea | String | VARCHAR2(40) | × | √ |   | × | null |  
-vendorId | String | VARCHAR2(40) | × | √ |   | × | null |  
-vendorLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
-dummyWaferLocation | String | VARCHAR2(40) | × | √ |   | × | null |  
-organizationId | String | VARCHAR2(40) | × | √ |   | × | null |  
-subinventorycode | String | VARCHAR2(40) | × | √ |   | × | null |  
-processFg | String | VARCHAR2(40) | × | √ |   | × | null |  
-bondedSlotId | String | VARCHAR2(40) | × | √ |   | × | null |  
-bondedWaferId | String | VARCHAR2(40) | × | √ |   | × | null |  
-dummyFirstUsedTime | String | VARCHAR2(18) | × | √ |   |   | YYYYMMDD.xxxxx |  
-dcollRequiredFlag | String | CHAR(1) | × | √ |   |   | F/T |  
-flash | String | CHAR(1) | × | √ |   |   | F |  
-inConStraint | String | CHAR(1) | × | √ |   |   | F |  
-inContamination | String | CHAR(1) | × | √ |   |   | F |  
-inFutureActionFlag | String | CHAR(1) | × | √ |   |   | F |  
-resourceKind | String | CHAR(1) | × | √ |   |   | F |  
-trackable | String | CHAR(1) | × | √ |   |   | F |  
-reworedFlag | String | CHAR(1) | × | √ |   | × | null |  
+-|nextStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|prevStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|prevStepPerReticleId | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|recipeName | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|reticleFamily | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|reticleId | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|sourceLotId | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|stepDescription | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|waferPpid | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|pmUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|accumulatedReworkCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|alterStepCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|cleaningCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|fabFutureActions | Integer | Number(132) | × | √ |   |   | 0 |  
+-|thickness | Integer | Number(132) | × | √ |   |   | 0 |  
+-|totalReworkCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|totalUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|usedCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|groupThickness | Integer | Number(132) | × | √ |   |   | 0 |  
+-|groupUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|probingCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|dummyReUsedCount | Integer | Number(132) | × | √ |   |   | 0 |  
+-|lateStreworkPlanId | String | VARCHAR2(51) | × | √ |   | × | null |  
+-|prevParentRef | String | VARCHAR2(45) | × | √ |   | × | null |  
+-|prevStepHiStref | String | VARCHAR2(45) | × | √ |   | × | null |  
+-|aliasName | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|currentPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|destEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|destEqpPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|destStockerId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|destStockerPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|destSubarea | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|displayState | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|dummyChamberId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|edcPlanName | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|edcPlanRevision | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|parent | String | VARCHAR2(45) | × | √ |   | × | null |  
+-|lastScrapHistory | String | VARCHAR2(46) | × | √ |   | × | null |  
+-|inQTimeFlag | String | CHAR(1) | × | √ |   | × | null |  
+-|extraStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|futureActionGroup | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|lastEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|monitorCycleStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|monitorStatus | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|nextResponseType | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|nextStepPath | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|orignalsLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|prevStepPerEqp | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|prevPhysicalLocation | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|processSpeedByQTime | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|requiredCapability | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|reservedEqpName | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|reserverdPortId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|resourceType | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|responsibleOwner | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|reticleSet | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|sourceComponentId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|subarea | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|vendorId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|vendorLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|dummyWaferLocation | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|organizationId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|subinventorycode | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|processFg | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|bondedSlotId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|bondedWaferId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|dummyFirstUsedTime | String | VARCHAR2(18) | × | √ |   |   | YYYYMMDD.xxxxx |  
+-|dcollRequiredFlag | String | CHAR(1) | × | √ |   |   | F/T |  
+-|flash | String | CHAR(1) | × | √ |   |   | F |  
+-|inConStraint | String | CHAR(1) | × | √ |   |   | F |  
+-|inContamination | String | CHAR(1) | × | √ |   |   | F |  
+-|inFutureActionFlag | String | CHAR(1) | × | √ |   |   | F |  
+-|resourceKind | String | CHAR(1) | × | √ |   |   | F |  
+-|trackable | String | CHAR(1) | × | √ |   |   | F |  
+-|reworedFlag | String | CHAR(1) | × | √ |   | × | null |  
 FabFutureAction | sysId | String | VARCHAR2(45) | √ | × |   |   | uuid |  
-actionBriefComment | String | VARCHAR2(4000) | × | √ |   |   | 100ttn |  
-actionDetailComment | String | VARCHAR2(4000) | × | √ |   |   | 8 |  
-stepHandle | String | VARCHAR2(255) | × | √ |   |   | xxx.1.xxx 数字 |  
-repositionHandle | String | VARCHAR2(255) | × | √ |   |   | 可null,同上 |  
-returnStepHandle | String | VARCHAR2(255) | × | √ |   | × | null |  
-reasonOrComment | String | VARCHAR2(255) | × | √ |   |   | 11位，"CMP_SRC" |  
-groupHisKey | String | VARCHAR2(255) | × | √ |   |   | split_20200506153620 |  
-futureActionGroup | String | VARCHAR2(255) | × | √ |   | × | null |  
-adhocPlanGroup | String | VARCHAR2(255) | × | √ |   |   | A083165_2021052096073 |  
-newAdhocPepth | Integer | Number(132) | × | √ |   |   | 0/1 |  
-newAdhocPlanGroup | String | VARCHAR2(255) | × | √ |   |   | A083165_2022052116000 |  
-adhocDepth | Integer | Number(132) | × | √ |   |   | 0/1 |  
-planName | String | VARCHAR2(51) | × | √ |   |   | 8位 |  
-stepId | String | VARCHAR2(51) | × | √ |   |   | 8 |  
-prePortType | String | VARCHAR2(40) | × | √ |   |   |   |  
-wipObject | String | VARCHAR2(45) | × | √ |   |   | uuid |  
-wipEvent | String | VARCHAR2(45) | × | √ |   |   | uuid |  
-wipobjectType | String | VARCHAR2(40) | × | √ |   |   | Lot |  
-productName | String | VARCHAR2(40) | × | √ |   |   | 5 |  
-adhocPlanName | String | VARCHAR2(40) | × | √ |   |   | 10 |  
-type | String | VARCHAR2(40) | × | √ |   |   | futureHold |  
-actionId | String | VARCHAR2(40) | × | √ |   | × | null |  
-newProductName | String | VARCHAR2(40) | × | √ |   |   | yo23c |  
-newPlanName | String | VARCHAR2(40) | × | √ |   |   | 8位 |  
-userId | String | VARCHAR2(40) | × | √ |   |   | E903559 |  
-actionCommentCode | String | VARCHAR2(40) | × | √ |   |   | futureHold |  
-actionActivityOverride | String | VARCHAR2(40) | × | √ |   | × | null |  
-ChildLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
-productRevision | String | VARCHAR2(40) | × | √ |   |   | 0 |  
-planRevision | String | CHAR(10) | × | √ |   |   | 数字0-9 |  
-adhocPlanRevision | String | CHAR(10) | × | √ |   |   | 可空数字0-9 |  
-newProductRevision | String | CHAR(10) | × | √ |   |   | 0 |  
-newPlanRevision | String | CHAR(10) | × | √ |   |   | 0 |  
-performWipTransaction | String | CHAR(1) | × | √ |   |   | F |  
-iterateFlag | String | CHAR(1) | × | √ |   |   | F |  
-keepUnitEndProcess | String | CHAR(1) | × | √ |   |   | F |  
+-|actionBriefComment | String | VARCHAR2(4000) | × | √ |   |   | 100ttn |  
+-|actionDetailComment | String | VARCHAR2(4000) | × | √ |   |   | 8 |  
+-|stepHandle | String | VARCHAR2(255) | × | √ |   |   | xxx.1.xxx 数字 |  
+-|repositionHandle | String | VARCHAR2(255) | × | √ |   |   | 可null,同上 |  
+-|returnStepHandle | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|reasonOrComment | String | VARCHAR2(255) | × | √ |   |   | 11位，"CMP_SRC" |  
+-|groupHisKey | String | VARCHAR2(255) | × | √ |   |   | split_20200506153620 |  
+-|futureActionGroup | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|adhocPlanGroup | String | VARCHAR2(255) | × | √ |   |   | A083165_2021052096073 |  
+-|newAdhocPepth | Integer | Number(132) | × | √ |   |   | 0/1 |  
+-|newAdhocPlanGroup | String | VARCHAR2(255) | × | √ |   |   | A083165_2022052116000 |  
+-|adhocDepth | Integer | Number(132) | × | √ |   |   | 0/1 |  
+-|planName | String | VARCHAR2(51) | × | √ |   |   | 8位 |  
+-|stepId | String | VARCHAR2(51) | × | √ |   |   | 8 |  
+-|prePortType | String | VARCHAR2(40) | × | √ |   |   |   |  
+-|wipObject | String | VARCHAR2(45) | × | √ |   |   | uuid |  
+-|wipEvent | String | VARCHAR2(45) | × | √ |   |   | uuid |  
+-|wipobjectType | String | VARCHAR2(40) | × | √ |   |   | Lot |  
+-|productName | String | VARCHAR2(40) | × | √ |   |   | 5 |  
+-|adhocPlanName | String | VARCHAR2(40) | × | √ |   |   | 10 |  
+-|type | String | VARCHAR2(40) | × | √ |   |   | futureHold |  
+-|actionId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|newProductName | String | VARCHAR2(40) | × | √ |   |   | yo23c |  
+-|newPlanName | String | VARCHAR2(40) | × | √ |   |   | 8位 |  
+-|userId | String | VARCHAR2(40) | × | √ |   |   | E903559 |  
+-|actionCommentCode | String | VARCHAR2(40) | × | √ |   |   | futureHold |  
+-|actionActivityOverride | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|ChildLotId | String | VARCHAR2(40) | × | √ |   | × | null |  
+-|productRevision | String | VARCHAR2(40) | × | √ |   |   | 0 |  
+-|planRevision | String | CHAR(10) | × | √ |   |   | 数字0-9 |  
+-|adhocPlanRevision | String | CHAR(10) | × | √ |   |   | 可空数字0-9 |  
+-|newProductRevision | String | CHAR(10) | × | √ |   |   | 0 |  
+-|newPlanRevision | String | CHAR(10) | × | √ |   |   | 0 |  
+-|performWipTransaction | String | CHAR(1) | × | √ |   |   | F |  
+-|iterateFlag | String | CHAR(1) | × | √ |   |   | F |  
+-|keepUnitEndProcess | String | CHAR(1) | × | √ |   |   | F |  
 FabInPilotProcess | sysId | String | VARCHAR2(45) | × | × |   |   | uuid |  
-pilotComment | String | VARCHAR2(4000) | × | √ |   |   | 20 |  
-pilotRecipeId | String | VARCHAR2(255) | × | √ |   |   | 20 |  
-pilotStepSeq | String | VARCHAR2(255) | × | √ |   |   | 6位 |  
-pilotAdhocPlanGroup | String | VARCHAR2(255) | × | √ |   | × | null |  
-triggeringKey | String | VARCHAR2(255) | × | √ |   |   | MES_yyymmdd |  
-usedRecipe | String | VARCHAR2(255) | × | √ |   |   | 250位 |  
-usedPpid | String | VARCHAR2(255) | × | √ |   |   |   |  
-pilotWaferCount | Integer | Number(132) | × | √ |   |   | 20 |  
-maxTryCount | Integer | Number(132) | × | √ |   |   | 1 |  
-currentTryCount | Integer | Number(132) | × | √ |   |   | 1 |  
-pilotAdhocDepth | Integer | Number(132) | × | √ |   |   | 0 |  
-usedRotateOrder | Integer | Number(132) | × | √ |   |   | -1 |  
-minWaferCountForFurnace | Integer | Number(132) | × | √ |   |   | -1 |  
-pilotOrder | Integer | Number(132) | × | √ |   |   | 10 |  
-maxWaferCountForFurnace | Integer | Number(132) | × | √ |   |   | -1 |  
-pilotProductId | String | VARCHAR2(51) | × | √ |   |   | xxx.1 |  
-pilotStepId | String | VARCHAR2(51) | × | √ |   |   | xxx.1 |  
-pilotLotSysId | String | VARCHAR2(45) | × | √ |   |   | uuid |  
-parentLotSysId | String | VARCHAR2(45) | × | √ |   |   | uuid |  
+-|pilotComment | String | VARCHAR2(4000) | × | √ |   |   | 20 |  
+-|pilotRecipeId | String | VARCHAR2(255) | × | √ |   |   | 20 |  
+-|pilotStepSeq | String | VARCHAR2(255) | × | √ |   |   | 6位 |  
+-|pilotAdhocPlanGroup | String | VARCHAR2(255) | × | √ |   | × | null |  
+-|triggeringKey | String | VARCHAR2(255) | × | √ |   |   | MES_yyymmdd |  
+-|usedRecipe | String | VARCHAR2(255) | × | √ |   |   | 250位 |  
+-|usedPpid | String | VARCHAR2(255) | × | √ |   |   |   |  
+-|pilotWaferCount | Integer | Number(132) | × | √ |   |   | 20 |  
+-|maxTryCount | Integer | Number(132) | × | √ |   |   | 1 |  
+-|currentTryCount | Integer | Number(132) | × | √ |   |   | 1 |  
+-|pilotAdhocDepth | Integer | Number(132) | × | √ |   |   | 0 |  
+-|usedRotateOrder | Integer | Number(132) | × | √ |   |   | -1 |  
+-|minWaferCountForFurnace | Integer | Number(132) | × | √ |   |   | -1 |  
+-|pilotOrder | Integer | Number(132) | × | √ |   |   | 10 |  
+-|maxWaferCountForFurnace | Integer | Number(132) | × | √ |   |   | -1 |  
+-|pilotProductId | String | VARCHAR2(51) | × | √ |   |   | xxx.1 |  
+-|pilotStepId | String | VARCHAR2(51) | × | √ |   |   | xxx.1 |  
+-|pilotLotSysId | String | VARCHAR2(45) | × | √ |   |   | uuid |  
+-|parentLotSysId | String | VARCHAR2(45) | × | √ |   |   | uuid |  
 futureHoldRef | String | VARCHAR2(45) | × | √ |   |   | uuid |  
 eqpType | String | VARCHAR2(40) | × | √ |   |   | 8 |  
 eqpName | String | VARCHAR2(40) | × | √ |   |   | 8 |  
