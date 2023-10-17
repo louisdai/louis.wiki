@@ -69,20 +69,20 @@ FabCompontExt|19.80456576 | 12.51333333 | 18.77
 
 
 表名 | 字段名 | 转换类型 | ORACLE_TYPE | 主键 | 是否可为空 | 是否外键 | 长存环境是否有数据 | 样例 | 备注
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-FabRcdLithoParaInfo | sysId | String | VARCHAR2(45) | √ | × |   |   | uuid |  
-ovlData | String | VARCHAR2(18) | × | √ |   |   |   |  
-retideId | String | VARCHAR2(40) | × | √ |   |   |   |  
-focus | String | VARCHAR2(40) | × | √ |   |   |   |  
-focusStep | String | VARCHAR2(40) | × | √ |   |   |   |  
-energy | String | VARCHAR2(40) | × | √ |   |   |   |  
-energyStep | String | VARCHAR2(40) | × | √ |   |   |   |  
-FabRcdStepInfo_NIM | sequence | Integer | Number(132) | √ | × |   |   |   |  
-fromId | String | VARCHAR2(45) | √ | × |   |   |   |  
-linkName | String | VARCHAR2(45) | √ | × |   |   |   |  
-keyData | String | VARCHAR2(45) | × | √ |   |   |   |  
-toId | String | VARCHAR2(45) | × | √ |   |   |   |  
-keyType | String | VARCHAR2(45) | × | √ |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+FabRcdLithoParaInfo | sysId | String | VARCHAR2(45) | √ | × |  - |  - | uuid |  
+ovlData | String | VARCHAR2(18) | × | √ |  - |  - |  - |  
+retideId | String | VARCHAR2(40) | × | √ | -  | -  |  - |  
+focus | String | VARCHAR2(40) | × | √ |  - | -  | -  |  
+focusStep | String | VARCHAR2(40) | × | √ | -  |-   |  - |  
+energy | String | VARCHAR2(40) | × | √ |  - |  - | -  |  
+energyStep | String | VARCHAR2(40) | × | √ |  - |-   | -  |  
+FabRcdStepInfo_NIM | sequence | Integer | Number(132) | √ | × |  - | -  | -  |  
+fromId | String | VARCHAR2(45) | √ | × |   -|  - | -  |  
+linkName | String | VARCHAR2(45) | √ | × |  - |  - | -  |  
+keyData | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
+toId | String | VARCHAR2(45) | × | √ |-   |   -| -  |  
+keyType | String | VARCHAR2(45) | × | √ |  - | -  | -  |  
 FabComponentEXT | sysId | String | VARCHAR2(45) | √ | × |   |   | uuid |  
 nextStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
 prevStepSeq | String | VARCHAR2(255) | × | √ |   | × | null |  
