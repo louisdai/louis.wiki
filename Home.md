@@ -9,7 +9,7 @@ FABEQPEQUIPMENTTXT -》ISENABLENTBLOADPORT，ISNTBTYPE
 ----
 @尋音
 
-||||
+| | | |
 |--|--|--|--|
 |FwWipTransaction|SYSID|FabLotExt | PARENT |
 |FabinQTimeProcess|SYSID|FWLOT｜SYSID|
