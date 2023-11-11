@@ -9,9 +9,6 @@ FABEQPEQUIPMENTTXT -》ISENABLENTBLOADPORT，ISNTBTYPE
 ----
 @尋音
 
-<img width="788" alt="image" src="https://github.com/louisdai/louis/assets/10142538/76b8ed64-f9de-465c-9170-82c0cc5d3377">
-<img width="813" alt="image" src="https://github.com/louisdai/louis/assets/10142538/1db3237d-87d6-4d88-ace3-11a599e7143b">
-
 ｜｜｜｜
 ｜--｜--｜--｜--｜
 ｜FwWipTransaction｜SYSID｜FabLotExt | PARENT |
