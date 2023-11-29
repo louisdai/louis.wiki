@@ -7,12 +7,8 @@ FABRCPRECIPECHAMBERFLOW ->CHAMBERFLOWMODE
 FABEQPEQUIPMENTTXT -》ISENABLENTBLOADPORT，ISNTBTYPE
  
 ----
-@尋音
+<img width="842" alt="image" src="https://github.com/louisdai/louis/assets/10142538/e1d6ac91-3a31-405a-a926-47f97695cb42">
 
-| | | | |
-| -- |--| -- | -- |
-|FwWipTransaction|SYSID|FabLotExt | PARENT |
-|FabinQTimeProcess|SYSID|FWLOT|SYSID|
 
 
 ---
