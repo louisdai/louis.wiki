@@ -8,3 +8,8 @@ ipf:
     apf-change-source-attr-name-with-underline: ${SOURCE_ATTR_NAME_WITH_UNDERLINE:false}
     apf-change-output-attr-name-with-underline: ${OUTPUT_ATTR_NAME_WITH_UNDERLINE:false}
     apf-change-dsd-column-name-with-underline: ${DSD_COLUMN_NAME_WITH_UNDERLINE:false}
+
+
+
+upperCase
+withUnderline
